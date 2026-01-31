@@ -28,10 +28,18 @@ yarn-error.*
 
 # macOS
 .DS_Store
+._*
 *.pem
 
 # local env files
 .env*.local
+.env
+
+# Convex generated
+convex/_generated/
+
+# Temp files
+.tmp/
 
 # typescript
 *.tsbuildinfo
